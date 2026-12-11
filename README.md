@@ -105,3 +105,18 @@ University of Niagara Falls Canada
 
 Collaborative academic project.
 
+### S&P 500 Risk Segmentation & Profitability Analysis
+
+Financial analytics project exploring company risk,
+financial performance and EBITDA prediction.
+
+**Highlights:**
+- Analyzed 502 company/security records
+- Applied K-Means clustering and PCA
+- Compared classification and regression models
+- Evaluated feature importance and model limitations
+
+**Tools:** Python, Pandas, Scikit-learn, Seaborn
+
+[![GitHub](https://img.shields.io/badge/GitHub-View_Project-181717?style=for-the-badge&logo=github)](https://github.com/Zeelkumar/sp500-risk-profitability-analysis)
+
